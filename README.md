@@ -12,6 +12,8 @@ There are two versions, meant to have the same rules, clues and wording:
 
 Both work without an internet connection or an account.
 
+![The Mystery Mansion talking organizer web page: a moonlit mansion beside a console with a green display and keypad](docs/screenshot.png)
+
 ## Web page
 
 Download `Mystery-Mansion-Organizer.html` and open it in a current browser on a
