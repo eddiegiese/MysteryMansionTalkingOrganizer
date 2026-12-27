@@ -93,3 +93,7 @@ Voices** (**Read & Speak** on newer versions).
 The two versions share no code. A change to codes, clues or messages has to be
 made in both the HTML file and `MysteryMansion/Game`, then checked with
 **Cmd+U** in Xcode. The tests cover only the app.
+
+## Copyright
+
+© 2026 Eddie Giese. All rights reserved. Not affiliated with or endorsed by the game's publisher.
